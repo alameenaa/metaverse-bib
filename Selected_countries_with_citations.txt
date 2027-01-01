@@ -1,0 +1,49 @@
+﻿id	country	documents	citations	total link strength
+7	australia	46	1147	25.00
+8	austria	10	107	6.00
+11	belgium	9	211	6.00
+14	brazil	19	129	6.00
+16	canada	26	873	14.00
+18	china	78	2295	33.00
+19	colombia	6	26	4.00
+23	czech republic	5	38	2.00
+24	denmark	6	253	4.00
+27	egypt	9	472	7.00
+30	finland	16	312	7.00
+31	france	28	575	12.00
+32	germany	52	672	17.00
+33	ghana	5	67	5.00
+34	greece	11	280	6.00
+35	hong kong	15	1054	11.00
+36	hungary	6	7	1.00
+37	india	42	216	10.00
+38	indonesia	11	47	1.00
+39	iran	7	337	4.00
+41	ireland	7	72	3.00
+42	israel	6	708	3.00
+43	italy	87	1475	17.00
+46	japan	16	410	6.00
+56	malaysia	25	171	11.00
+63	netherlands	14	309	9.00
+64	new zealand	12	482	5.00
+65	nigeria	5	53	2.00
+66	norway	6	210	4.00
+67	pakistan	9	116	8.00
+72	poland	18	320	8.00
+74	portugal	23	280	10.00
+78	russian federation	9	76	1.00
+79	saudi arabia	9	350	8.00
+80	serbia	6	112	3.00
+81	singapore	7	13	4.00
+82	slovakia	7	76	2.00
+85	south africa	20	306	7.00
+86	south korea	27	1036	14.00
+87	spain	33	496	10.00
+89	sweden	13	295	6.00
+90	switzerland	10	326	8.00
+92	taiwan	16	55	8.00
+94	thailand	6	26	1.00
+97	turkey	11	110	5.00
+100	united arab emirates	10	113	2.00
+101	united kingdom	105	3090	62.00
+102	united states	211	4496	50.00

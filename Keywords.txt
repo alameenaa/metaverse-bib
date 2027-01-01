@@ -1,0 +1,81 @@
+﻿id	keyword	occurrences	total link strength
+150	artificial intelligence	21	15.00
+163	assessment	6	4.00
+183	augmented reality	74	61.00
+184	augmented reality (ar)	9	6.00
+237	bim	12	11.00
+257	blockchain	6	5.00
+271	building information modeling	5	4.00
+273	building information modelling	6	5.00
+395	computer vision	6	6.00
+408	construction	29	26.00
+418	construction industry	13	13.00
+424	construction safety	29	25.00
+438	construction workers	5	2.00
+468	covid-19	16	12.00
+564	digital technologies	6	5.00
+571	digital twin	14	12.00
+576	digitalization	6	6.00
+628	education	19	18.00
+711	ergonomics	25	20.00
+744	extended reality	15	12.00
+815	gamification	6	6.00
+866	hazard identification	6	6.00
+883	health	12	11.00
+887	health and safety	29	21.00
+891	health and safety training	5	5.00
+959	hse	7	7.00
+973	human factors	10	10.00
+994	human-computer interaction	9	8.00
+1001	human-robot collaboration	6	6.00
+1042	immersive learning	8	8.00
+1049	immersive technologies	11	11.00
+1050	immersive technology	9	7.00
+1052	immersive virtual reality	8	7.00
+1092	industry	5	5.00
+1093	industry 4.0	30	28.00
+1095	industry 5.0	8	8.00
+1147	internet of things	5	5.00
+1221	learning	5	5.00
+1254	machine learning	16	13.00
+1263	magnetic resonance imaging	8	5.00
+1324	mental health	7	5.00
+1337	metaverse	12	9.00
+1361	mining	9	7.00
+1371	mixed reality	22	18.00
+1445	musculoskeletal disorders	5	4.00
+1510	occupational health	45	27.00
+1511	occupational health and safety	22	17.00
+1536	occupational safety	28	26.00
+1539	occupational safety and health	26	22.00
+1591	osh	5	5.00
+1846	rehabilitation	6	5.00
+1876	review	6	4.00
+1881	risk	5	5.00
+1884	risk assessment	14	12.00
+1890	risk management	9	8.00
+1893	risk perception	5	4.00
+1906	robotics	9	8.00
+1919	safety	39	34.00
+1923	safety and health	5	4.00
+1936	safety education	5	5.00
+1945	safety management	11	11.00
+1959	safety training	29	26.00
+2003	sensors	6	4.00
+2005	serious game	5	4.00
+2006	serious games	10	9.00
+2027	simulation	12	11.00
+2199	technology	5	5.00
+2255	training	42	39.00
+2256	training and education	6	6.00
+2315	usability	6	4.00
+2322	user experience	6	6.00
+2352	virtual environment	6	6.00
+2353	virtual environments	6	5.00
+2366	virtual reality	212	169.00
+2367	virtual reality (vr)	9	6.00
+2382	virtual reality training	6	3.00
+2419	vocational rehabilitation	7	2.00
+2426	vr	17	14.00
+2516	workplace	6	5.00
+2522	workplace safety	10	9.00
